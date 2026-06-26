@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Primary palette - deep blues and purples */
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+  --color-primary-900: #312e81;
+
+  /* Accent - vibrant cyan/teal */
+  --color-accent-400: #22d3ee;
+  --color-accent-500: #06b6d4;
+  --color-accent-600: #0891b2;
+
+  /* Success */
+  --color-success-400: #4ade80;
+  --color-success-500: #22c55e;
+
+  /* Warning */
+  --color-warning-400: #fbbf24;
+  --color-warning-500: #f59e0b;
+
+  /* Danger */
+  --color-danger-400: #f87171;
+  --color-danger-500: #ef4444;
+
+  /* Surface colors for dark glassmorphism */
+  --color-surface-900: #0a0a1a;
+  --color-surface-800: #111127;
+  --color-surface-700: #1a1a3e;
+  --color-surface-600: #232350;
+  --color-surface-500: #2d2d62;
+}
+
+@utility animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility shadow-glow-yellow {
+  filter: drop-shadow(0 0 8px rgba(234, 179, 8, 0.6));
+}
+
+@utility shadow-glow-green {
+  filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.6));
+}
+
+@utility shadow-glow-blue {
+  filter: drop-shadow(0 0 8px rgba(6, 182, 212, 0.6));
+}
